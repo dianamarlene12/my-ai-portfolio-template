@@ -1,0 +1,151 @@
+order_id,city,courier,order_date,promised_date,delivered_date,delay_reason
+ORD-0001,Mumbai,BlueDart,2026-11-29,2026-12-01,2026-12-07,No issue reported
+ORD-0002,Pune,ParcelPro,2026-10-31,2026-11-05,2026-11-05,Item replenishment pending
+ORD-0003,Delhi,MetroExpress,2026-11-28,2026-12-14,,Seasonal order volume spike
+ORD-0004,Delhi,MetroExpress,2026-11-25,2026-11-28,2026-11-28,Customer location access restricted
+ORD-0005,Chennai,QuickKart,2026-11-09,2026-12-12,,Package awaiting dispatch scan
+ORD-0006,Pune,QuickKart,2026-11-26,2026-12-03,2026-12-09,Item replenishment pending
+ORD-0007,Hyderabad,ParcelPro,2026-11-05,2026-11-07,2026-11-07,Seasonal order volume spike
+ORD-0008,Hyderabad,ParcelPro,2026-11-28,2026-12-01,2026-12-08,No issue reported
+ORD-0009,Pune,MetroExpress,2026-11-04,2026-12-13,,Vehicle breakdown during transit
+ORD-0010,Hyderabad,ParcelPro,2026-11-06,2026-11-11,2026-11-10,Seasonal order volume spike
+ORD-0011,Bengaluru,MetroExpress,2026-11-09,2026-11-11,2026-11-11,Vehicle breakdown during transit
+ORD-0012,Hyderabad,SwiftShip,2026-11-27,2026-12-04,2026-12-05,No issue reported
+ORD-0013,Kochi,BlueDart,2026-11-15,2026-11-20,2026-11-20,Item replenishment pending
+ORD-0014,Delhi,QuickKart,2026-11-15,2026-12-13,,Item replenishment pending
+ORD-0015,Kochi,BlueDart,2026-12-18,2026-12-20,,Seasonal order volume spike
+ORD-0016,Chennai,MetroExpress,2026-11-01,2026-12-11,,No issue reported
+ORD-0017,Pune,ParcelPro,2026-11-05,2026-11-07,2026-11-06,Package awaiting dispatch scan
+ORD-0018,Hyderabad,BlueDart,2026-11-10,2026-11-16,2026-11-23,Seasonal order volume spike
+ORD-0019,Coimbatore,SwiftShip,2026-11-29,2026-12-12,,Sorting hub backlog
+ORD-0020,Hyderabad,BlueDart,2026-11-18,2026-12-10,,Item replenishment pending
+ORD-0021,Mumbai,BlueDart,2026-12-06,2026-12-09,,Item replenishment pending
+ORD-0022,Delhi,SwiftShip,2026-12-04,2026-12-10,2026-12-16,Item replenishment pending
+ORD-0023,Kochi,MetroExpress,2026-11-18,2026-11-25,2026-11-25,Package awaiting dispatch scan
+ORD-0024,Kochi,SwiftShip,2026-11-07,2026-11-14,2026-11-13,Item replenishment pending
+ORD-0025,Pune,BlueDart,2026-11-15,2026-11-19,2026-11-18,Vehicle breakdown during transit
+ORD-0026,Bengaluru,SwiftShip,2026-12-02,2026-12-09,2026-12-17,Vehicle breakdown during transit
+ORD-0027,Bengaluru,BlueDart,2026-11-24,2026-12-10,,Sorting hub backlog
+ORD-0028,Bengaluru,BlueDart,2026-11-11,2026-11-15,2026-11-15,Vehicle breakdown during transit
+ORD-0029,Kochi,QuickKart,2026-11-06,2026-11-13,2026-11-20,No issue reported
+ORD-0030,Mumbai,SwiftShip,2026-12-09,2026-12-15,2026-12-19,Sorting hub backlog
+ORD-0031,Bengaluru,MetroExpress,2026-11-15,2026-12-09,,Heavy rain disrupted transport
+ORD-0032,Hyderabad,QuickKart,2026-11-23,2026-11-26,2026-11-26,Heavy rain disrupted transport
+ORD-0033,Pune,SwiftShip,2026-12-02,2026-12-11,,Package awaiting dispatch scan
+ORD-0034,Hyderabad,ParcelPro,2026-11-08,2026-11-11,2026-11-11,Customer location access restricted
+ORD-0035,Chennai,MetroExpress,2026-11-01,2026-11-05,2026-11-11,No issue reported
+ORD-0036,Chennai,BlueDart,2026-11-22,2026-11-29,2026-11-29,Customer location access restricted
+ORD-0037,Mumbai,ParcelPro,2026-12-15,2026-12-18,,Sorting hub backlog
+ORD-0038,Mumbai,ParcelPro,2026-11-05,2026-11-08,2026-11-07,Sorting hub backlog
+ORD-0039,Coimbatore,QuickKart,2026-11-09,2026-11-14,2026-11-14,Item replenishment pending
+ORD-0040,Kochi,QuickKart,2026-11-13,2026-11-17,2026-11-17,Item replenishment pending
+ORD-0041,Bengaluru,MetroExpress,2026-11-17,2026-11-20,2026-11-19,Seasonal order volume spike
+ORD-0042,Pune,QuickKart,2026-11-15,2026-11-17,2026-11-16,Customer location access restricted
+ORD-0043,Hyderabad,QuickKart,2026-11-10,2026-12-12,,Vehicle breakdown during transit
+ORD-0044,Pune,BlueDart,2026-12-10,2026-12-15,2026-12-16,Customer location access restricted
+ORD-0045,Mumbai,SwiftShip,2026-11-29,2026-12-05,2026-12-05,Heavy rain disrupted transport
+ORD-0046,Hyderabad,SwiftShip,2026-12-02,2026-12-12,,Customer location access restricted
+ORD-0047,Delhi,MetroExpress,2026-11-30,2026-12-04,2026-12-04,Vehicle breakdown during transit
+ORD-0048,Pune,QuickKart,2026-11-07,2026-11-13,2026-11-18,Customer location access restricted
+ORD-0049,Bengaluru,QuickKart,2026-11-10,2026-11-14,2026-11-20,No issue reported
+ORD-0050,Delhi,BlueDart,2026-12-12,2026-12-17,,No issue reported
+ORD-0051,Pune,ParcelPro,2026-11-22,2026-11-25,2026-11-30,Vehicle breakdown during transit
+ORD-0052,Pune,MetroExpress,2026-11-24,2026-11-29,2026-11-29,Heavy rain disrupted transport
+ORD-0053,Kochi,SwiftShip,2026-11-16,2026-11-23,2026-11-23,Sorting hub backlog
+ORD-0054,Kochi,SwiftShip,2026-11-18,2026-12-11,,Package awaiting dispatch scan
+ORD-0055,Coimbatore,QuickKart,2026-11-01,2026-11-08,2026-11-14,Customer location access restricted
+ORD-0056,Bengaluru,BlueDart,2026-11-13,2026-11-17,2026-11-21,Sorting hub backlog
+ORD-0057,Kochi,QuickKart,2026-11-03,2026-11-09,2026-11-14,Vehicle breakdown during transit
+ORD-0058,Pune,BlueDart,2026-11-06,2026-11-10,2026-11-13,Heavy rain disrupted transport
+ORD-0059,Kochi,BlueDart,2026-11-20,2026-12-13,,Vehicle breakdown during transit
+ORD-0060,Pune,QuickKart,2026-11-05,2026-11-10,2026-11-10,Seasonal order volume spike
+ORD-0061,Pune,BlueDart,2026-10-31,2026-11-02,2026-11-02,Package awaiting dispatch scan
+ORD-0062,Kochi,QuickKart,2026-11-14,2026-11-17,2026-11-16,Vehicle breakdown during transit
+ORD-0063,Chennai,SwiftShip,2026-11-19,2026-11-25,2026-11-25,Seasonal order volume spike
+ORD-0064,Hyderabad,ParcelPro,2026-11-30,2026-12-07,2026-12-06,Sorting hub backlog
+ORD-0065,Mumbai,ParcelPro,2026-11-04,2026-12-10,,Package awaiting dispatch scan
+ORD-0066,Kochi,ParcelPro,2026-11-26,2026-11-30,2026-11-30,Heavy rain disrupted transport
+ORD-0067,Delhi,ParcelPro,2026-11-06,2026-12-11,,No issue reported
+ORD-0068,Pune,BlueDart,2026-12-07,2026-12-12,2026-12-11,Heavy rain disrupted transport
+ORD-0069,Delhi,SwiftShip,2026-11-23,2026-12-09,,Heavy rain disrupted transport
+ORD-0070,Delhi,QuickKart,2026-12-07,2026-12-09,2026-12-09,Item replenishment pending
+ORD-0071,Delhi,ParcelPro,2026-11-11,2026-11-17,2026-11-17,Item replenishment pending
+ORD-0072,Kochi,SwiftShip,2026-12-05,2026-12-07,2026-12-07,Seasonal order volume spike
+ORD-0073,Chennai,SwiftShip,2026-11-24,2026-12-01,2026-12-05,No issue reported
+ORD-0074,Kochi,SwiftShip,2026-10-31,2026-11-02,2026-11-04,Item replenishment pending
+ORD-0075,Delhi,SwiftShip,2026-10-31,2026-11-03,2026-11-04,Item replenishment pending
+ORD-0076,Hyderabad,ParcelPro,2026-11-27,2026-12-02,2026-12-02,No issue reported
+ORD-0077,Chennai,BlueDart,2026-11-01,2026-11-07,2026-11-07,Vehicle breakdown during transit
+ORD-0078,Kochi,ParcelPro,2026-12-17,2026-12-20,,Customer location access restricted
+ORD-0079,Kochi,QuickKart,2026-11-17,2026-11-20,2026-11-28,No issue reported
+ORD-0080,Coimbatore,SwiftShip,2026-11-25,2026-11-30,2026-12-03,Vehicle breakdown during transit
+ORD-0081,Coimbatore,QuickKart,2026-11-30,2026-12-06,2026-12-14,Package awaiting dispatch scan
+ORD-0082,Chennai,SwiftShip,2026-11-25,2026-12-12,,Sorting hub backlog
+ORD-0083,Kochi,MetroExpress,2026-11-10,2026-11-13,2026-11-15,Vehicle breakdown during transit
+ORD-0084,Delhi,BlueDart,2026-12-16,2026-12-18,,Vehicle breakdown during transit
+ORD-0085,Hyderabad,MetroExpress,2026-11-25,2026-12-01,2026-11-30,Seasonal order volume spike
+ORD-0086,Kochi,MetroExpress,2026-11-25,2026-11-28,2026-11-29,Item replenishment pending
+ORD-0087,Delhi,BlueDart,2026-11-15,2026-12-13,,Seasonal order volume spike
+ORD-0088,Hyderabad,MetroExpress,2026-12-05,2026-12-11,,Vehicle breakdown during transit
+ORD-0089,Mumbai,SwiftShip,2026-11-24,2026-11-30,2026-12-01,Item replenishment pending
+ORD-0090,Kochi,MetroExpress,2026-11-10,2026-11-16,2026-11-24,No issue reported
+ORD-0091,Coimbatore,MetroExpress,2026-11-13,2026-11-18,2026-11-18,No issue reported
+ORD-0092,Hyderabad,QuickKart,2026-11-08,2026-11-12,2026-11-15,Item replenishment pending
+ORD-0093,Mumbai,BlueDart,2026-11-05,2026-12-09,,Heavy rain disrupted transport
+ORD-0094,Pune,BlueDart,2026-11-30,2026-12-14,,Sorting hub backlog
+ORD-0095,Coimbatore,BlueDart,2026-12-09,2026-12-13,2026-12-13,No issue reported
+ORD-0096,Kochi,MetroExpress,2026-12-13,2026-12-17,,Heavy rain disrupted transport
+ORD-0097,Delhi,MetroExpress,2026-12-10,2026-12-15,2026-12-19,Item replenishment pending
+ORD-0098,Pune,QuickKart,2026-11-13,2026-11-15,2026-11-15,Package awaiting dispatch scan
+ORD-0099,Bengaluru,SwiftShip,2026-11-14,2026-12-12,,Sorting hub backlog
+ORD-0100,Chennai,MetroExpress,2026-12-08,2026-12-14,2026-12-21,Seasonal order volume spike
+ORD-0101,Bengaluru,SwiftShip,2026-11-19,2026-11-22,2026-11-22,Heavy rain disrupted transport
+ORD-0102,Bengaluru,BlueDart,2026-12-17,2026-12-19,,No issue reported
+ORD-0103,Mumbai,MetroExpress,2026-12-10,2026-12-16,2026-12-23,Seasonal order volume spike
+ORD-0104,Delhi,BlueDart,2026-11-13,2026-11-19,2026-11-26,Customer location access restricted
+ORD-0105,Delhi,BlueDart,2026-11-03,2026-11-07,2026-11-06,No issue reported
+ORD-0106,Coimbatore,BlueDart,2026-11-14,2026-12-09,,Heavy rain disrupted transport
+ORD-0107,Pune,ParcelPro,2026-11-08,2026-11-10,2026-11-16,Sorting hub backlog
+ORD-0108,Chennai,SwiftShip,2026-11-15,2026-11-18,2026-11-19,Vehicle breakdown during transit
+ORD-0109,Bengaluru,MetroExpress,2026-11-22,2026-12-11,,No issue reported
+ORD-0110,Mumbai,MetroExpress,2026-11-11,2026-11-13,2026-11-15,Package awaiting dispatch scan
+ORD-0111,Bengaluru,ParcelPro,2026-12-09,2026-12-15,2026-12-14,Vehicle breakdown during transit
+ORD-0112,Kochi,MetroExpress,2026-11-19,2026-11-22,2026-11-24,Sorting hub backlog
+ORD-0113,Delhi,MetroExpress,2026-11-11,2026-11-16,2026-11-16,Package awaiting dispatch scan
+ORD-0114,Mumbai,MetroExpress,2026-12-05,2026-12-11,2026-12-11,Heavy rain disrupted transport
+ORD-0115,Chennai,ParcelPro,2026-12-07,2026-12-10,2026-12-10,Item replenishment pending
+ORD-0116,Mumbai,SwiftShip,2026-11-19,2026-11-21,2026-11-21,No issue reported
+ORD-0117,Chennai,QuickKart,2026-12-13,2026-12-20,,Sorting hub backlog
+ORD-0118,Delhi,QuickKart,2026-11-09,2026-11-13,2026-11-19,Vehicle breakdown during transit
+ORD-0119,Kochi,ParcelPro,2026-11-02,2026-11-08,2026-11-08,Sorting hub backlog
+ORD-0120,Chennai,QuickKart,2026-12-06,2026-12-13,2026-12-18,Customer location access restricted
+ORD-0121,Chennai,QuickKart,2026-11-21,2026-11-27,2026-11-27,Seasonal order volume spike
+ORD-0122,Coimbatore,ParcelPro,2026-12-15,2026-12-17,,Heavy rain disrupted transport
+ORD-0123,Mumbai,QuickKart,2026-11-22,2026-11-27,2026-11-27,Package awaiting dispatch scan
+ORD-0124,Bengaluru,QuickKart,2026-12-14,2026-12-16,,Seasonal order volume spike
+ORD-0125,Chennai,ParcelPro,2026-12-08,2026-12-10,2026-12-15,Package awaiting dispatch scan
+ORD-0126,Pune,MetroExpress,2026-12-09,2026-12-15,2026-12-20,Seasonal order volume spike
+ORD-0127,Bengaluru,SwiftShip,2026-12-05,2026-12-11,2026-12-19,Item replenishment pending
+ORD-0128,Hyderabad,ParcelPro,2026-12-05,2026-12-12,2026-12-16,No issue reported
+ORD-0129,Pune,QuickKart,2026-11-02,2026-12-12,,Vehicle breakdown during transit
+ORD-0130,Mumbai,BlueDart,2026-11-08,2026-11-12,2026-11-12,Vehicle breakdown during transit
+ORD-0131,Delhi,MetroExpress,2026-11-18,2026-11-21,2026-11-29,Seasonal order volume spike
+ORD-0132,Kochi,SwiftShip,2026-11-06,2026-12-09,,No issue reported
+ORD-0133,Bengaluru,QuickKart,2026-11-13,2026-11-17,2026-11-17,Customer location access restricted
+ORD-0134,Delhi,ParcelPro,2026-11-23,2026-12-14,,Package awaiting dispatch scan
+ORD-0135,Hyderabad,MetroExpress,2026-11-28,2026-12-05,2026-12-05,Customer location access restricted
+ORD-0136,Pune,SwiftShip,2026-11-11,2026-11-15,2026-11-14,Heavy rain disrupted transport
+ORD-0137,Mumbai,MetroExpress,2026-11-08,2026-11-12,2026-11-19,Seasonal order volume spike
+ORD-0138,Kochi,SwiftShip,2026-12-05,2026-12-14,,Sorting hub backlog
+ORD-0139,Mumbai,MetroExpress,2026-12-03,2026-12-10,2026-12-10,Vehicle breakdown during transit
+ORD-0140,Kochi,MetroExpress,2026-11-01,2026-12-14,,Sorting hub backlog
+ORD-0141,Bengaluru,BlueDart,2026-11-09,2026-11-15,2026-11-19,Item replenishment pending
+ORD-0142,Bengaluru,BlueDart,2026-12-15,2026-12-17,,Heavy rain disrupted transport
+ORD-0143,Chennai,SwiftShip,2026-10-31,2026-12-12,,Vehicle breakdown during transit
+ORD-0144,Hyderabad,QuickKart,2026-12-05,2026-12-11,2026-12-11,Item replenishment pending
+ORD-0145,Kochi,MetroExpress,2026-11-13,2026-11-17,2026-11-22,Package awaiting dispatch scan
+ORD-0146,Kochi,BlueDart,2026-11-02,2026-11-08,2026-11-13,Vehicle breakdown during transit
+ORD-0147,Hyderabad,SwiftShip,2026-11-11,2026-12-14,,No issue reported
+ORD-0148,Delhi,SwiftShip,2026-11-27,2026-12-01,2026-12-09,Sorting hub backlog
+ORD-0149,Mumbai,MetroExpress,2026-12-01,2026-12-03,2026-12-03,Item replenishment pending
+ORD-0150,Pune,MetroExpress,2026-11-16,2026-11-18,2026-11-18,Package awaiting dispatch scan

@@ -1,0 +1,11 @@
+SYSTEM PROMPT
+Classify each supplied internal delay reason into exactly one standard bucket:
+Weather, Logistics, High Order Volume, Address/Delivery Access, Inventory,
+Operational, Other.
+Return valid JSON only:
+{"classifications":[{"reason":"...","bucket":"..."}]}
+Do not add explanations or extra keys.
+
+USER PROMPT TEMPLATE
+Classify these delay reasons:
+{distinct_reason_strings}
