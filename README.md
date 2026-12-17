@@ -59,7 +59,7 @@ The app opens with the bundled sample CSV. Upload another CSV to replace it.
 
 ## AI workflow and prompts
 
-All LLM calls use the Groq API through the official `groq` Python client. Model used: `llama-3.3-70b-versatile`.
+All LLM calls use the Groq API through the official `groq` Python client. Model used: `openai/gpt-oss-120b`.
 
 - **Customer messages:** sends only delivery status and delay duration for one order. The prompt asks for a concise apology and reassurance, with no dates, courier, internal notes, blame, or delivery estimate. `prompts/customer_message.txt`.
 - **Operations summary:** sends only top-five courier and city aggregate records computed by pandas. `prompts/operations_summary.txt`.
